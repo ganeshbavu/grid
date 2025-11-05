@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grid templates</title>
+    <style>
+        .parent{
+            height:1000px;
+            width:100vw;
+            display:grid;
+            grid-template-columns:repeat(20,250px);
+            border: 5px;
+            background-color: greenyellow;
+            gap: 3px,3px;
+            grid-template-areas:
+            'item1 item2 item3'
+            'item4 item5 item5'
+            'item6 item5 item5';
+        }
+         .parent>img{
+            height:100%;
+            width:100%;
+            border:3px solid lightcoral;
+         }
+        .item1{
+            /* background-color:yellow;
+            place-self: center,center; */
+            grid-area: item1 ;
+        }
+        .item2{
+            /* background-color:salmon;
+            justify-content:center; */
+            grid-area:item2 ;}
+        .item3{
+            /* background-color: aqua;
+            justify-content: center; */
+            grid-area: item3;
+        }
+        .item4{
+            /* background-color: blue;
+            justify-content: center; */
+            grid-area: item4;
+        }
+        .item5{
+            /* background-color: azure; */
+            /* align-content: center; */
+            grid-area: item5;
+        }
+        .item6{
+            grid-area: item6;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="parent">
+      <img src="https://d3lhatfimi1ec.cloudfront.net/1E62B4AA-5FF5-4E1E-9CF2-21F6F144B9E4/Products/Medium/bud.jpg?V=05092025143009" alt=""class="item11">
+      <img src="https://i.pinimg.com/736x/9e/94/a8/9e94a8356b769ea126110e332019fb18.jpg" alt=""class="item2">
+      <img src="https://images.pexels.com/photos/2286972/pexels-photo-2286972.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500" alt=""class="item3">
+      <img src="https://images.picxy.com/cache/2020/8/21/d6efc43637264bc01b3aa1a59806615b.jpg" alt=""class="item4">
+      <img src=https://indian-retailer.s3.ap-south-1.amazonaws.com/s3fs-public/2024-06/image%20%283%29_1.jpg alt=""class="item5">
+      <img src="https://assets.architecturaldigest.in/photos/6008410190af823e42a3b9ea/master/w_1600%2Cc_limit/Indian-craft-beers-alcohol-must-try-Vanilla-Porter-Kimaya.jpg" alt=""class="item6">
+
+    </div>
+</body>
+</html>
